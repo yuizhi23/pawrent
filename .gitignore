@@ -1,0 +1,11 @@
+node_modules/
+dist/
+picts/
+scripts/
+public/assets/previews/
+.DS_Store
+*.pyc
+__pycache__/
+.env
+.env.*
+!.env.example
